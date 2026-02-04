@@ -1,0 +1,73 @@
+ *{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: rgb(255, 0, 251);
+}
+
+.box{
+    width: 1000px;
+    margin: auto;
+    padding: 30px;
+    background: white;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+.card{
+    width: 200px;
+    height: 200px;
+    background: #b637f5;
+    border-radius: 6px;
+    display: flex;
+    padding: 10px;
+    gap: 10px;
+}
+.card span{
+    width: 40px;
+    height: 40px;
+    background: rgb(174, 237, 2);
+    border-radius: 2px;
+}
+.ikki{
+    align-items: flex-start;
+    flex-direction: column;
+}
+.uch{
+    display: flex;
+    flex-wrap: wrap;    
+}
+.tort{
+    align-items: flex-start;
+    justify-content: space-between;
+}
+.besh{
+
+}
+.olti{
+    align-items: flex-start;
+    justify-content: flex-end;
+}
+.yetti{
+   align-items: flex-start;
+   justify-content: center;
+}
+.skkiz{
+   align-items:flex-start;
+   justify-content: space-between;
+}
+.toqqiz{
+    
+}
+.on{
+    align-items: flex-end;
+    justify-content: ;
+}
+.onbir{
+   align-items: center;
+}
+.onikki{
+   justify-content: space-around;
+}
